@@ -5,3 +5,5 @@ To use the new grabber, go to **Profiles** and check **Expert mode**, then go to
 If you want Prismatik to work when playing DirectX games, Check **Automatically launch with admin rights** during installation, then check **Enable DX hooking** in the experimental settings. This works only if you are a local Administrator.
 
 For everything else, see the original documentation at https://github.com/woodenshark/Lightpack-docs
+
+You can create issues [here](https://github.com/psieg/Lightpack/issues) and I'll see what I can do. Contributions are welcome!
