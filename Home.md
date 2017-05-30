@@ -1,4 +1,4 @@
-###This is a fork of the original Lightpack focusing on better grabbing on Windows.
+### This is a fork of the original Lightpack focusing on better grabbing on Windows.
 
 To use the new grabber, go to **Profiles** and check **Expert mode**, then go to **Experimental** and set the **Capture source** to **Win8 Desktop Duplication**
 
